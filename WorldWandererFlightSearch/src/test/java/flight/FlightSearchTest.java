@@ -1,5 +1,20 @@
 package test.java.flight;
 
+/*
+ * Author: Tharindu Attanayaka
+ * Student ID: s4195067
+ * Course: ISYS3413 – Software Engineering Fundamentals
+ * Assignment 4: FlightSearch Function Implementation
+ *
+ * Description:
+ * This class validates flight search criteria according to 11 assignment conditions.
+ * It checks passenger limits, date logic, seating class rules, and airport validity.
+ * Returns true if all criteria are valid and initializes attributes; otherwise false.
+ *
+ * I developed and tested this code using JUnit 5 in Eclipse.
+ */
+
+
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
